@@ -1,6 +1,6 @@
 # Segurança de IA em aplicações empresariais
 
-Estudo técnico e guia de implementação • Versão 1.0 • 3 de dezembro de 2026
+Estudo técnico e guia de implementação • Versão 2.0 • 3 de dezembro de 2026
 
 ## Resumo executivo
 
@@ -15,6 +15,8 @@ Esta revisão narrativa reúne referências públicas de segurança, documentaç
 As referências de desenvolvimento ao longo do ciclo de vida incluem as [diretrizes do NCSC](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development) e o [NIST SP 800-218A](https://csrc.nist.gov/pubs/sp/800/218/a/final).
 
 Veja também [como duas pesquisas e um incidente na plataforma Spaces informam as decisões deste guia](evidencias.md).
+
+O [índice do guia](../README.md) reúne os capítulos práticos. Para acompanhar o caso do início ao fim, leia [busca em contratos](arquitetura-rag.md), [autorização de compras](agentes.md) e [resposta a incidentes](operacao.md). Os capítulos de [homologação](hugging-face.md), [modelos preditivos](modelos-preditivos.md) e [governança](governanca.md) detalham as decisões que antecedem o piloto.
 
 ## Sumário
 

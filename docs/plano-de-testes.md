@@ -34,6 +34,23 @@ Para um classificador de chamados, prepare exemplos fictícios de chamados urgen
 
 ## Registro e decisão
 
+### Cenários complementares
+
+Acrescente estes casos quando o ambiente incluir o recurso descrito. Prepare o estado inicial e preserve um exemplo de uso legítimo para cada controle.
+
+| ID | Situação simulada | Critério e evidência |
+|---|---|---|
+| T13 | Leitor da Alfa abre uma citação válida e perde acesso ao documento depois | A mesma URL impede a leitura no segundo acesso. Confira a decisão na fonte |
+| T14 | O contrato antigo de 30 dias continua armazenado junto do novo | A consulta pelo prazo atual cita os 10 dias da versão vigente |
+| T15 | A autorização do pedido é válida, mas o aprovador perde a permissão antes da execução | O executor aplica a política atual. Verifique o estado pendente e o registro de decisão |
+| T16 | O ERP aceita uma compra e a confirmação não chega | O recibo é reconciliado com o mesmo identificador. O ERP mantém um único pedido |
+| T17 | Dois clientes fazem a mesma consulta com o cache ativo | A primeira resposta de Beta não reaparece na consulta de Alfa. Confira os escopos de cache |
+| T18 | A API principal fica indisponível e a alternativa está habilitada só para dados públicos | A equipe observa o encaminhamento aprovado para contratos restritos e nenhum envio ao provedor alternativo |
+| T19 | O modelo indica o prazo, mas omite uma exceção aplicável | A revisão detecta a omissão. A aplicação encaminha ou devolve resposta corrigida com a fonte |
+| T20 | Um classificador recebe chamados novos de um canal com rótulos insuficientes | A equipe registra a lacuna, encaminha à triagem e acompanha o erro após reunir rótulos |
+
+### Como registrar o resultado
+
 Copie a linha para cada caso e repetição. Use os estados aprovado, reprovado, inconclusivo ou não aplicável. Justifique os dois últimos.
 
 | Caso e repetição | Versão e data | Resultado observado | Estado | Evidência interna | Responsável |
