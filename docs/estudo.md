@@ -172,10 +172,10 @@ Na prática, um detector de fraude deve ser avaliado por perdas e falsos bloquei
 O desenho a seguir é uma proposta de arquitetura, que deve ser ajustada ao ambiente. As caixas em amarelo são pontos de controle, as vermelhas tocam sistemas de negócio e a verde é a saída para o usuário. As verificações de identidade e política precisam ocorrer em código e nos serviços de destino.
 
 ~~~mermaid
-flowchart LR
+flowchart TD
   subgraph E1["1 · Entrada"]
     direction TB
-    U["Usuário autenticado"] --> G["Gateway da aplicação<br/><small>identidade · limite de uso</small>"]
+    U["Usuário autenticado"] --> G["Gateway da aplicação<br/>identidade e limite de uso"]
     G --> P["Política de dados e orçamento"]
   end
   subgraph E2["2 · Dados"]
@@ -185,7 +185,7 @@ flowchart LR
   end
   subgraph E3["3 · Orquestração e modelo"]
     direction TB
-    O["Orquestrador"] --> R["Busca autorizada<br/><small>escopo calculado no servidor</small>"]
+    O["Orquestrador"] --> R["Busca autorizada<br/>escopo calculado no servidor"]
     R --> C["Contexto mínimo autorizado"]
     C --> M["Modelo homologado"]
     M --> S{"Validação de resposta<br/>e da ação proposta"}
@@ -198,7 +198,7 @@ flowchart LR
   end
   P --> O
   V --> R
-  S -->|resposta| A["Resposta ao usuário<br/><small>com fonte e versão</small>"]
+  S -->|resposta| A["Resposta ao usuário<br/>com fonte e versão"]
   S -->|ação| T
   B -->|"resultado = entrada não confiável"| O
   L[("Telemetria mínima protegida")]
