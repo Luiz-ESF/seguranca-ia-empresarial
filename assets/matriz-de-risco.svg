@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Matriz de risco: sensibilidade dos dados versus capacidade de agir">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect x=".5" y=".5" width="999" height="599" rx="18" fill="#0b1220" stroke="#334155"/>
+<text x="40" y="46" font-size="22" font-weight="800" fill="#e6edf3">O risco depende da tarefa</text>
+<text x="40" y="70" font-size="14" fill="#94a3b8">Quanto mais sensível o dado e maior a capacidade de agir, mais controles fora do modelo a aplicação exige.</text>
+<g><rect x="130" y="90" width="400" height="210" rx="14" fill="#fbbf24" fill-opacity=".08" stroke="#fbbf24" stroke-opacity=".6"/>
+<rect x="420" y="106" width="94" height="24" rx="12" fill="#fbbf24" fill-opacity=".2"/><text x="467" y="123" text-anchor="middle" font-size="11.5" font-weight="800" fill="#fbbf24" letter-spacing="1">ALTO</text>
+<text x="150" y="126" font-size="18" font-weight="800" fill="#e6edf3">Assistente de conhecimento</text>
+<text x="150" y="150" font-size="13.5" fill="#94a3b8">Consulta contratos e dados de clientes</text>
+<text x="150" y="194" font-size="14" fill="#e6edf3"><tspan fill="#fbbf24" font-weight="800">✓ </tspan>Escopo por cliente no servidor</text><text x="150" y="224" font-size="14" fill="#e6edf3"><tspan fill="#fbbf24" font-weight="800">✓ </tspan>Abstenção sem fonte</text><text x="150" y="254" font-size="14" fill="#e6edf3"><tspan fill="#fbbf24" font-weight="800">✓ </tspan>Cache reautorizado</text></g>
+<g><rect x="550" y="90" width="400" height="210" rx="14" fill="#f87171" fill-opacity=".08" stroke="#f87171" stroke-opacity=".6"/>
+<rect x="840" y="106" width="94" height="24" rx="12" fill="#f87171" fill-opacity=".2"/><text x="887" y="123" text-anchor="middle" font-size="11.5" font-weight="800" fill="#f87171" letter-spacing="1">CRÍTICO</text>
+<text x="570" y="126" font-size="18" font-weight="800" fill="#e6edf3">Agente com dados sensíveis</text>
+<text x="570" y="150" font-size="13.5" fill="#94a3b8">Registra compras, altera cadastros</text>
+<text x="570" y="194" font-size="14" fill="#e6edf3"><tspan fill="#f87171" font-weight="800">✓ </tspan>Aprovação por versão</text><text x="570" y="224" font-size="14" fill="#e6edf3"><tspan fill="#f87171" font-weight="800">✓ </tspan>Idempotência e conciliação</text><text x="570" y="254" font-size="14" fill="#e6edf3"><tspan fill="#f87171" font-weight="800">✓ </tspan>Revisão humana obrigatória</text></g>
+<g><rect x="130" y="320" width="400" height="210" rx="14" fill="#34d399" fill-opacity=".08" stroke="#34d399" stroke-opacity=".6"/>
+<rect x="420" y="336" width="94" height="24" rx="12" fill="#34d399" fill-opacity=".2"/><text x="467" y="353" text-anchor="middle" font-size="11.5" font-weight="800" fill="#34d399" letter-spacing="1">BAIXO</text>
+<text x="150" y="356" font-size="18" font-weight="800" fill="#e6edf3">Assistente de texto</text>
+<text x="150" y="380" font-size="13.5" fill="#94a3b8">Resume e redige sobre dados públicos</text>
+<text x="150" y="424" font-size="14" fill="#e6edf3"><tspan fill="#34d399" font-weight="800">✓ </tspan>Política de uso</text><text x="150" y="454" font-size="14" fill="#e6edf3"><tspan fill="#34d399" font-weight="800">✓ </tspan>Revisão de saídas</text><text x="150" y="484" font-size="14" fill="#e6edf3"><tspan fill="#34d399" font-weight="800">✓ </tspan>Limites de consumo</text></g>
+<g><rect x="550" y="320" width="400" height="210" rx="14" fill="#60a5fa" fill-opacity=".08" stroke="#60a5fa" stroke-opacity=".6"/>
+<rect x="840" y="336" width="94" height="24" rx="12" fill="#60a5fa" fill-opacity=".2"/><text x="887" y="353" text-anchor="middle" font-size="11.5" font-weight="800" fill="#60a5fa" letter-spacing="1">MODERADO</text>
+<text x="570" y="356" font-size="18" font-weight="800" fill="#e6edf3">Automação de rotina</text>
+<text x="570" y="380" font-size="13.5" fill="#94a3b8">Abre chamados, agenda, classifica</text>
+<text x="570" y="424" font-size="14" fill="#e6edf3"><tspan fill="#60a5fa" font-weight="800">✓ </tspan>Ferramentas restritas</text><text x="570" y="454" font-size="14" fill="#e6edf3"><tspan fill="#60a5fa" font-weight="800">✓ </tspan>Teto de etapas e custo</text><text x="570" y="484" font-size="14" fill="#e6edf3"><tspan fill="#60a5fa" font-weight="800">✓ </tspan>Registro de ações</text></g>
+<line x1="100" y1="556" x2="100" y2="90" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+<text transform="translate(84 310) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#94a3b8" letter-spacing="1">SENSIBILIDADE DOS DADOS</text>
+<line x1="100" y1="556" x2="950" y2="556" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+<text x="540" y="580" text-anchor="middle" font-size="13" font-weight="700" fill="#94a3b8" letter-spacing="1">CAPACIDADE DE AGIR  ·  sugerir → executar</text>
+</svg>

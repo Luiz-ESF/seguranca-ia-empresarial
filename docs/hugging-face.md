@@ -32,6 +32,16 @@ flowchart TD
   G -->|Não| X
   G -->|Sim| H["Registrar e promover a versão avaliada"]
   H --> I["Monitorar e reavaliar mudanças"]
+  classDef inicio fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#1e3a8a
+  classDef decisao fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#78350f
+  classDef ok fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#14532d
+  classDef alerta fill:#fee2e2,stroke:#dc2626,stroke-width:2px,color:#7f1d1d
+  classDef etapa fill:#f1f5f9,stroke:#64748b,color:#0f172a
+  class A inicio
+  class C,E,G decisao
+  class X alerta
+  class B,D,F,I etapa
+  class H ok
 ~~~
 
 ~~~text
@@ -47,6 +57,8 @@ SE houver falha de autorização ou exposição de credencial
 SE a versão passar nas condições do caso
   → vincular resultado, manifesto, responsável e plano de retorno
 ~~~
+
+> O passo a passo com verificação de formato, varredura, manifesto de hashes e bloqueio na implantação está no [algoritmo 7](pseudocodigo.md#7-homologar-um-modelo-do-hugging-face).
 
 O formato safetensors reduz o risco de execução de código ao desserializar pesos em comparação com formatos baseados em pickle. O comportamento do modelo, o código de apoio e as bibliotecas mantêm riscos próprios. Verifique a revisão obtida e a compatibilidade do carregador. Mantenha a execução de código do repositório desativada por padrão e avalie exceções explicitamente. A verificação de hashes corresponde à integridade frente à referência de confiança registrada. [Safetensors](https://huggingface.co/docs/safetensors/index) · [Carregamento de modelos](https://huggingface.co/docs/transformers/models) · [OWASP LLM04](https://genai.owasp.org/llm2026/llm042026-supply-chain/)
 

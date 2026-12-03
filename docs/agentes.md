@@ -36,6 +36,16 @@ flowchart TD
   M -->|Sim| G
   M -->|Ainda incerto| N["Encaminhar para conciliação manual"]
   L -->|Encontrou o pedido| K
+  classDef inicio fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#1e3a8a
+  classDef decisao fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#78350f
+  classDef ok fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#14532d
+  classDef alerta fill:#fee2e2,stroke:#dc2626,stroke-width:2px,color:#7f1d1d
+  classDef etapa fill:#f1f5f9,stroke:#64748b,color:#0f172a
+  class A inicio
+  class B,E,H,J,M decisao
+  class C,F,N alerta
+  class D,G,I,L etapa
+  class K ok
 ~~~
 
 No exemplo, o comprador da Alfa prepara um pedido de R$ 800. O aprovador recebe empresa, fornecedor, itens, moeda, valor, centro de custo e versão. Se o valor subir para R$ 950 ou se o fornecedor mudar, a versão aprovada não pode autorizar a versão editada. O serviço de aprovação associa a decisão à versão revisada e informa o prazo de validade. O executor usa a política atual e registra a decisão mesmo se o modelo alegar que a aprovação já ocorreu.
@@ -54,6 +64,8 @@ RECEBER referência de rascunho e da aprovação
      └─ novo → registrar intenção e enviar com o mesmo identificador
   → gravar estado e vincular resultado ao identificador do pedido
 ~~~
+
+> A versão detalhada, com conciliação e segregação de funções, está no [algoritmo 5 do pseudocódigo](pseudocodigo.md#5-executar-uma-ação-com-aprovação-e-idempotência).
 
 Idempotência depende da capacidade do destino de recusar duplicatas ou da existência de outra forma confiável de controlar a repetição. Se a integração perder a resposta depois do envio e não conseguir consultar o pedido, conserve o estado como incerto e encaminhe para conciliação. Uma nova tentativa automática pode registrar outra compra. Em um ERP que oferece idempotência, mantenha a mesma chave nas tentativas da mesma operação e teste sua validade durante todo o período em que a fila pode repetir o envio.
 

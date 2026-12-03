@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="674" viewBox="0 0 1100 674" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Oito camadas de defesa de uma aplicação de IA, da identidade ao sistema de negócio">
+<rect x=".5" y=".5" width="1099" height="673" rx="18" fill="#0b1220" stroke="#334155"/>
+<text x="40" y="46" font-size="22" font-weight="800" fill="#e6edf3">Defesa em camadas</text>
+<text x="40" y="72" font-size="14" fill="#94a3b8">Cada camada funciona mesmo que a anterior falhe. O modelo fica no meio: ele propõe, os serviços ao redor decidem.</text>
+<g><rect x="40" y="92" width="1020" height="54" rx="12" fill="#111a2e" stroke="#60a5fa" stroke-opacity=".55"/>
+<rect x="40" y="92" width="8" height="54" rx="4" fill="#60a5fa"/>
+<circle cx="80" cy="119" r="15" fill="#60a5fa" fill-opacity=".18" stroke="#60a5fa"/><text x="80" y="124" text-anchor="middle" font-size="14" font-weight="800" fill="#60a5fa">1</text>
+<text x="110" y="115" font-size="16" font-weight="700" fill="#e6edf3">Identidade e gateway</text>
+<text x="110" y="135" font-size="13" fill="#94a3b8">Autentica, associa a solicitação a uma pessoa e limita uso e custo</text>
+<rect x="910" y="106" width="134" height="26" rx="13" fill="#60a5fa" fill-opacity=".14" stroke="#60a5fa" stroke-opacity=".6"/>
+<text x="977" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#60a5fa">LLM06</text></g>
+<g><rect x="54" y="156" width="992" height="54" rx="12" fill="#111a2e" stroke="#38bdf8" stroke-opacity=".55"/>
+<rect x="54" y="156" width="8" height="54" rx="4" fill="#38bdf8"/>
+<circle cx="94" cy="183" r="15" fill="#38bdf8" fill-opacity=".18" stroke="#38bdf8"/><text x="94" y="188" text-anchor="middle" font-size="14" font-weight="800" fill="#38bdf8">2</text>
+<text x="124" y="179" font-size="16" font-weight="700" fill="#e6edf3">Política de dados</text>
+<text x="124" y="199" font-size="13" fill="#94a3b8">Calcula o escopo no servidor e falha fechado se a política não carregar</text>
+<rect x="896" y="170" width="134" height="26" rx="13" fill="#38bdf8" fill-opacity=".14" stroke="#38bdf8" stroke-opacity=".6"/>
+<text x="963" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#38bdf8">LLM02</text></g>
+<g><rect x="68" y="220" width="964" height="54" rx="12" fill="#111a2e" stroke="#22d3ee" stroke-opacity=".55"/>
+<rect x="68" y="220" width="8" height="54" rx="4" fill="#22d3ee"/>
+<circle cx="108" cy="247" r="15" fill="#22d3ee" fill-opacity=".18" stroke="#22d3ee"/><text x="108" y="252" text-anchor="middle" font-size="14" font-weight="800" fill="#22d3ee">3</text>
+<text x="138" y="243" font-size="16" font-weight="700" fill="#e6edf3">Busca autorizada</text>
+<text x="138" y="263" font-size="13" fill="#94a3b8">Filtra cliente, vigência e campos antes de o modelo ver qualquer trecho</text>
+<rect x="882" y="234" width="134" height="26" rx="13" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-opacity=".6"/>
+<text x="949" y="252" text-anchor="middle" font-size="12" font-weight="700" fill="#22d3ee">LLM09</text></g>
+<g><rect x="82" y="284" width="936" height="54" rx="12" fill="#111a2e" stroke="#34d399" stroke-opacity=".55"/>
+<rect x="82" y="284" width="8" height="54" rx="4" fill="#34d399"/>
+<circle cx="122" cy="311" r="15" fill="#34d399" fill-opacity=".18" stroke="#34d399"/><text x="122" y="316" text-anchor="middle" font-size="14" font-weight="800" fill="#34d399">4</text>
+<text x="152" y="307" font-size="16" font-weight="700" fill="#e6edf3">Contexto mínimo</text>
+<text x="152" y="327" font-size="13" fill="#94a3b8">Mascara dados pessoais, remove segredos e delimita conteúdo como dado</text>
+<rect x="868" y="298" width="134" height="26" rx="13" fill="#34d399" fill-opacity=".14" stroke="#34d399" stroke-opacity=".6"/>
+<text x="935" y="316" text-anchor="middle" font-size="12" font-weight="700" fill="#34d399">LLM01 · LLM08</text></g>
+<g><rect x="96" y="348" width="908" height="54" rx="12" fill="#111a2e" stroke="#a3e635" stroke-opacity=".55"/>
+<rect x="96" y="348" width="8" height="54" rx="4" fill="#a3e635"/>
+<circle cx="136" cy="375" r="15" fill="#a3e635" fill-opacity=".18" stroke="#a3e635"/><text x="136" y="380" text-anchor="middle" font-size="14" font-weight="800" fill="#a3e635">5</text>
+<text x="166" y="371" font-size="16" font-weight="700" fill="#e6edf3">Modelo homologado</text>
+<text x="166" y="391" font-size="13" fill="#94a3b8">Versão fixada, manifesto com hashes e avaliação no domínio</text>
+<rect x="854" y="362" width="134" height="26" rx="13" fill="#a3e635" fill-opacity=".14" stroke="#a3e635" stroke-opacity=".6"/>
+<text x="921" y="380" text-anchor="middle" font-size="12" font-weight="700" fill="#a3e635">LLM04 · LLM05</text></g>
+<g><rect x="110" y="412" width="880" height="54" rx="12" fill="#111a2e" stroke="#fbbf24" stroke-opacity=".55"/>
+<rect x="110" y="412" width="8" height="54" rx="4" fill="#fbbf24"/>
+<circle cx="150" cy="439" r="15" fill="#fbbf24" fill-opacity=".18" stroke="#fbbf24"/><text x="150" y="444" text-anchor="middle" font-size="14" font-weight="800" fill="#fbbf24">6</text>
+<text x="180" y="435" font-size="16" font-weight="700" fill="#e6edf3">Validação de saída</text>
+<text x="180" y="455" font-size="13" fill="#94a3b8">Esquema, fidelidade à fonte, abstenção e codificação por destino</text>
+<rect x="840" y="426" width="134" height="26" rx="13" fill="#fbbf24" fill-opacity=".14" stroke="#fbbf24" stroke-opacity=".6"/>
+<text x="907" y="444" text-anchor="middle" font-size="12" font-weight="700" fill="#fbbf24">LLM07 · LLM10</text></g>
+<g><rect x="124" y="476" width="852" height="54" rx="12" fill="#111a2e" stroke="#fb923c" stroke-opacity=".55"/>
+<rect x="124" y="476" width="8" height="54" rx="4" fill="#fb923c"/>
+<circle cx="164" cy="503" r="15" fill="#fb923c" fill-opacity=".18" stroke="#fb923c"/><text x="164" y="508" text-anchor="middle" font-size="14" font-weight="800" fill="#fb923c">7</text>
+<text x="194" y="499" font-size="16" font-weight="700" fill="#e6edf3">Autorização da ação</text>
+<text x="194" y="519" font-size="13" fill="#94a3b8">Política atual, versão aprovada e segregação de funções</text>
+<rect x="826" y="490" width="134" height="26" rx="13" fill="#fb923c" fill-opacity=".14" stroke="#fb923c" stroke-opacity=".6"/>
+<text x="893" y="508" text-anchor="middle" font-size="12" font-weight="700" fill="#fb923c">LLM03</text></g>
+<g><rect x="138" y="540" width="824" height="54" rx="12" fill="#111a2e" stroke="#f87171" stroke-opacity=".55"/>
+<rect x="138" y="540" width="8" height="54" rx="4" fill="#f87171"/>
+<circle cx="178" cy="567" r="15" fill="#f87171" fill-opacity=".18" stroke="#f87171"/><text x="178" y="572" text-anchor="middle" font-size="14" font-weight="800" fill="#f87171">8</text>
+<text x="208" y="563" font-size="16" font-weight="700" fill="#e6edf3">Executor e sistema</text>
+<text x="208" y="583" font-size="13" fill="#94a3b8">Privilégio mínimo, idempotência e conciliação com o ERP</text>
+<rect x="812" y="554" width="134" height="26" rx="13" fill="#f87171" fill-opacity=".14" stroke="#f87171" stroke-opacity=".6"/>
+<text x="879" y="572" text-anchor="middle" font-size="12" font-weight="700" fill="#f87171">LLM03 · LLM10</text></g>
+<text x="550" y="648" text-anchor="middle" font-size="13" fill="#94a3b8">Telemetria mínima em todas as camadas: identificadores, versões e decisões, sem conteúdo bruto.</text>
+</svg>

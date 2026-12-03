@@ -30,6 +30,16 @@ flowchart TD
   F -->|Não| G["Ajustar a implantação ou a escolha do fornecedor"]
   F -->|Sim| H["Registrar evidências e validar o piloto"]
   H --> I["Reavaliar mudanças e testar plano de saída"]
+  classDef inicio fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#1e3a8a
+  classDef decisao fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#78350f
+  classDef ok fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#14532d
+  classDef alerta fill:#fee2e2,stroke:#dc2626,stroke-width:2px,color:#7f1d1d
+  classDef etapa fill:#f1f5f9,stroke:#64748b,color:#0f172a
+  class A inicio
+  class C,F decisao
+  class D,G alerta
+  class B,E,I etapa
+  class H ok
 ~~~
 
 Conferir contrato e configuração evita confundir uma capacidade disponível com uma proteção habilitada. Se o contrato permite definir retenção, verifique o valor configurado e as exceções. Se o provedor declara que dados de uma rota não são usados para treinamento, compare com as rotas de teste, suporte e contingência. Registre os subprocessadores, o canal e o prazo contratual para avisos de incidente e quais registros podem apoiar uma investigação.

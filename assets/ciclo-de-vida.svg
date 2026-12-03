@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="380" viewBox="0 0 1100 380" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Ciclo de vida de uma aplicação de IA em sete etapas, com a evidência esperada em cada uma">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x=".5" y=".5" width="1099" height="379" rx="18" fill="#0b1220" stroke="#334155"/>
+<text x="40" y="46" font-size="22" font-weight="800" fill="#e6edf3">Ciclo de vida e evidências</text>
+<text x="40" y="72" font-size="14" fill="#94a3b8">Cada etapa deixa uma evidência que a revisão de liberação consegue conferir.</text>
+<g><rect x="40" y="120" width="132" height="68" rx="14" fill="#60a5fa" fill-opacity=".14" stroke="#60a5fa" stroke-width="2"/>
+<text x="106" y="148" text-anchor="middle" font-size="12" font-weight="800" fill="#60a5fa" letter-spacing="1">ETAPA 1</text>
+<text x="106" y="170" text-anchor="middle" font-size="16" font-weight="800" fill="#e6edf3">Caso de uso</text>
+<text x="106" y="220" text-anchor="middle" font-size="12.5" fill="#94a3b8">Finalidade, dono</text><text x="106" y="238" text-anchor="middle" font-size="12.5" fill="#94a3b8">e consequência da</text><text x="106" y="256" text-anchor="middle" font-size="12.5" fill="#94a3b8">falha</text>
+<path d="M176 154 L182 154" stroke="#24324d" stroke-width="3" marker-end="url(#a)"/></g>
+<g><rect x="188" y="120" width="132" height="68" rx="14" fill="#38bdf8" fill-opacity=".14" stroke="#38bdf8" stroke-width="2"/>
+<text x="254" y="148" text-anchor="middle" font-size="12" font-weight="800" fill="#38bdf8" letter-spacing="1">ETAPA 2</text>
+<text x="254" y="170" text-anchor="middle" font-size="16" font-weight="800" fill="#e6edf3">Dados</text>
+<text x="254" y="220" text-anchor="middle" font-size="12.5" fill="#94a3b8">Origem, base</text><text x="254" y="238" text-anchor="middle" font-size="12.5" fill="#94a3b8">legal, retenção e</text><text x="254" y="256" text-anchor="middle" font-size="12.5" fill="#94a3b8">acesso</text>
+<path d="M324 154 L330 154" stroke="#24324d" stroke-width="3" marker-end="url(#a)"/></g>
+<g><rect x="336" y="120" width="132" height="68" rx="14" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-width="2"/>
+<text x="402" y="148" text-anchor="middle" font-size="12" font-weight="800" fill="#a78bfa" letter-spacing="1">ETAPA 3</text>
+<text x="402" y="170" text-anchor="middle" font-size="16" font-weight="800" fill="#e6edf3">Modelo</text>
+<text x="402" y="220" text-anchor="middle" font-size="12.5" fill="#94a3b8">Licença, revisão</text><text x="402" y="238" text-anchor="middle" font-size="12.5" fill="#94a3b8">fixada e</text><text x="402" y="256" text-anchor="middle" font-size="12.5" fill="#94a3b8">manifesto</text>
+<path d="M472 154 L478 154" stroke="#24324d" stroke-width="3" marker-end="url(#a)"/></g>
+<g><rect x="484" y="120" width="132" height="68" rx="14" fill="#fbbf24" fill-opacity=".14" stroke="#fbbf24" stroke-width="2"/>
+<text x="550" y="148" text-anchor="middle" font-size="12" font-weight="800" fill="#fbbf24" letter-spacing="1">ETAPA 4</text>
+<text x="550" y="170" text-anchor="middle" font-size="16" font-weight="800" fill="#e6edf3">Avaliação</text>
+<text x="550" y="220" text-anchor="middle" font-size="12.5" fill="#94a3b8">Barreiras antes</text><text x="550" y="238" text-anchor="middle" font-size="12.5" fill="#94a3b8">de médias de</text><text x="550" y="256" text-anchor="middle" font-size="12.5" fill="#94a3b8">qualidade</text>
+<path d="M620 154 L626 154" stroke="#24324d" stroke-width="3" marker-end="url(#a)"/></g>
+<g><rect x="632" y="120" width="132" height="68" rx="14" fill="#34d399" fill-opacity=".14" stroke="#34d399" stroke-width="2"/>
+<text x="698" y="148" text-anchor="middle" font-size="12" font-weight="800" fill="#34d399" letter-spacing="1">ETAPA 5</text>
+<text x="698" y="170" text-anchor="middle" font-size="16" font-weight="800" fill="#e6edf3">Implantação</text>
+<text x="698" y="220" text-anchor="middle" font-size="12.5" fill="#94a3b8">Artefato avaliado</text><text x="698" y="238" text-anchor="middle" font-size="12.5" fill="#94a3b8">= artefato em</text><text x="698" y="256" text-anchor="middle" font-size="12.5" fill="#94a3b8">produção</text>
+<path d="M768 154 L774 154" stroke="#24324d" stroke-width="3" marker-end="url(#a)"/></g>
+<g><rect x="780" y="120" width="132" height="68" rx="14" fill="#fb923c" fill-opacity=".14" stroke="#fb923c" stroke-width="2"/>
+<text x="846" y="148" text-anchor="middle" font-size="12" font-weight="800" fill="#fb923c" letter-spacing="1">ETAPA 6</text>
+<text x="846" y="170" text-anchor="middle" font-size="16" font-weight="800" fill="#e6edf3">Operação</text>
+<text x="846" y="220" text-anchor="middle" font-size="12.5" fill="#94a3b8">Alertas,</text><text x="846" y="238" text-anchor="middle" font-size="12.5" fill="#94a3b8">contenção e plano</text><text x="846" y="256" text-anchor="middle" font-size="12.5" fill="#94a3b8">de retorno</text>
+<path d="M916 154 L922 154" stroke="#24324d" stroke-width="3" marker-end="url(#a)"/></g>
+<g><rect x="928" y="120" width="132" height="68" rx="14" fill="#f87171" fill-opacity=".14" stroke="#f87171" stroke-width="2"/>
+<text x="994" y="148" text-anchor="middle" font-size="12" font-weight="800" fill="#f87171" letter-spacing="1">ETAPA 7</text>
+<text x="994" y="170" text-anchor="middle" font-size="16" font-weight="800" fill="#e6edf3">Retirada</text>
+<text x="994" y="220" text-anchor="middle" font-size="12.5" fill="#94a3b8">Revogar acessos e</text><text x="994" y="238" text-anchor="middle" font-size="12.5" fill="#94a3b8">eliminar</text><text x="994" y="256" text-anchor="middle" font-size="12.5" fill="#94a3b8">derivados</text>
+</g>
+<path d="M994 280 C 994 340, 106 340, 106 280" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#a)"/>
+<text x="550" y="350" text-anchor="middle" font-size="13" font-weight="600" fill="#94a3b8">mudança de modelo, dados, permissões ou ferramentas → nova avaliação</text>
+</svg>

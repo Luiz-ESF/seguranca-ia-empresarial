@@ -19,6 +19,16 @@ flowchart TD
   F -->|Sim| G["Publicar nova geração do índice"]
   G --> H["Retirar versões que perderam vigência"]
   H --> I["Reconciliar fontes, índice e cache"]
+  classDef inicio fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#1e3a8a
+  classDef decisao fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#78350f
+  classDef ok fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#14532d
+  classDef alerta fill:#fee2e2,stroke:#dc2626,stroke-width:2px,color:#7f1d1d
+  classDef etapa fill:#f1f5f9,stroke:#64748b,color:#0f172a
+  class A inicio
+  class B,F decisao
+  class C alerta
+  class D,E,H,I etapa
+  class G ok
 ~~~
 
 Algumas bases aceitam contratos em nome de várias filiais. Defina se a separação ocorre por cliente, organização, unidade ou uma combinação. O modelo de acesso deve usar os identificadores da fonte de autoridade. Em uma implantação com índices compartilhados, escolha um mecanismo que aplique o filtro no servidor, antes de entregar os candidatos ao modelo. Considere índices separados quando a sensibilidade, o contrato ou a consequência da mistura exigirem maior isolamento. A separação aumenta o custo de provisionamento, busca e manutenção. [OWASP sobre vetores e embeddings](https://genai.owasp.org/llm2026/llm092026-vector-and-embedding-weaknesses/)
@@ -39,6 +49,8 @@ INÍCIO → vincular a consulta à identidade autenticada
   │  └─ SIM → exibir resposta, citação e data de referência
   └─ Registrar versão e decisão de acesso com conteúdo minimizado
 ~~~
+
+> Veja a lógica de cache, vigência e citações no [algoritmo 2](pseudocodigo.md#2-buscar-com-autorização) e o mascaramento de dados pessoais no [algoritmo 3](pseudocodigo.md#3-minimizar-dados-pessoais-antes-do-modelo).
 
 O índice fornece candidatos e o serviço validador interpreta regras como vigência, produto, aditivo e titularidade. Uma citação precisa referenciar a versão realmente consultada. A página aberta ao clicar na citação também precisa aplicar a autorização atual. O serviço deve devolver apenas os metadados que o usuário pode ver, inclusive quando comunica falta de acesso.
 

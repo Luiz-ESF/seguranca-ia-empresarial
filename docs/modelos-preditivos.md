@@ -18,6 +18,16 @@ flowchart TD
   G -->|Não| H["Manter revisão humana e coletar evidências"]
   G -->|Sim| I["Testar em modo sombra e liberar por etapas"]
   I --> J["Monitorar erros e confirmar capacidade de retorno"]
+  classDef inicio fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#1e3a8a
+  classDef decisao fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#78350f
+  classDef ok fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#14532d
+  classDef alerta fill:#fee2e2,stroke:#dc2626,stroke-width:2px,color:#7f1d1d
+  classDef etapa fill:#f1f5f9,stroke:#64748b,color:#0f172a
+  class A inicio
+  class D,G decisao
+  class E,H alerta
+  class B,C,F,J etapa
+  class I ok
 ~~~
 
 Defina o rótulo com a operação. No exemplo, urgência corresponde a uma condição avaliada por responsáveis pelo atendimento. O rótulo pode refletir atrasos e regras anteriores. Revise amostras em que os avaliadores discordam. Separe períodos de treino e de validação e evite que registros do mesmo evento apareçam dos dois lados.

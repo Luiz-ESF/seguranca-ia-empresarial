@@ -90,6 +90,8 @@ A decisão deve comparar requisitos de dados, latência, custo total, suporte, c
 
 ## Ciclo de vida e ativos
 
+<p align="center"><img src="../assets/ciclo-de-vida.svg" width="100%" alt="Ciclo de vida de uma aplicação de IA em sete etapas" /></p>
+
 Os ativos incluem fontes de dados, índices vetoriais, pesos, adaptadores, tokenizadores, prompts, configurações, código, imagens de contêiner, credenciais, registros e resultados de avaliação.
 
 | Etapa | Pergunta de controle | Evidência sugerida |
@@ -122,6 +124,8 @@ Organize o registro de cada cenário em cinco campos.
 Considere um assistente de compras que lê um PDF enviado por um fornecedor. Instruções contidas no documento podem influenciar a resposta. Se o assistente também puder enviar contratos, o dano pode chegar a terceiros. Limitar a ferramenta à leitura e restringir os destinos de envio reduz essa exposição mesmo quando o modelo interpreta mal o PDF.
 
 O [MITRE ATLAS](https://atlas.mitre.org/) reúne casos e técnicas relacionados a ameaças contra sistemas de IA. Seus [dados oficiais](https://github.com/mitre-atlas/atlas-data) ajudam a identificar controles pertinentes. O catálogo, por si só, não mede a probabilidade de dano na empresa.
+
+<p align="center"><img src="../assets/matriz-de-risco.svg" width="100%" alt="Matriz de risco: sensibilidade dos dados versus capacidade de agir" /></p>
 
 ## Riscos de LLMs segundo o OWASP 2026
 
@@ -165,38 +169,63 @@ Na prática, um detector de fraude deve ser avaliado por perdas e falsos bloquei
 
 ## Arquitetura de referência
 
-O desenho a seguir é uma proposta de arquitetura, que deve ser ajustada ao ambiente. As verificações de identidade e política precisam ocorrer em código e nos serviços de destino.
+O desenho a seguir é uma proposta de arquitetura, que deve ser ajustada ao ambiente. As caixas em amarelo são pontos de controle, as vermelhas tocam sistemas de negócio e a verde é a saída para o usuário. As verificações de identidade e política precisam ocorrer em código e nos serviços de destino.
 
 ~~~mermaid
-flowchart TD
-    U["Usuário autenticado"] --> G["Gateway da aplicação"]
+flowchart LR
+  subgraph E1["1 · Entrada"]
+    direction TB
+    U["Usuário autenticado"] --> G["Gateway da aplicação<br/><small>identidade · limite de uso</small>"]
     G --> P["Política de dados e orçamento"]
-    P --> O["Orquestrador"]
-    O --> R["Busca autorizada por usuário e cliente"]
+  end
+  subgraph E2["2 · Dados"]
+    direction TB
     D["Fontes aprovadas"] --> I["Ingestão com revisão e linhagem"]
-    I --> V["Índice com isolamento"]
-    V --> R
+    I --> V["Índice com isolamento por cliente"]
+  end
+  subgraph E3["3 · Orquestração e modelo"]
+    direction TB
+    O["Orquestrador"] --> R["Busca autorizada<br/><small>escopo calculado no servidor</small>"]
     R --> C["Contexto mínimo autorizado"]
-    O --> C
     C --> M["Modelo homologado"]
-    M --> S["Validação de resposta e ação proposta"]
-    S --> A["Resposta ao usuário"]
-    S --> T["Autorização independente de ferramenta"]
-    T --> H["Aprovação humana quando exigida"]
-    H --> E["Executor com privilégio mínimo"]
-    E --> B["Sistema de negócio"]
-    B --> X["Resultado tratado como entrada não confiável"]
-    X --> O
-    G -.-> L["Telemetria mínima protegida"]
-    T -.-> L
-    E -.-> L
+    M --> S{"Validação de resposta<br/>e da ação proposta"}
+  end
+  subgraph E4["4 · Ação"]
+    direction TB
+    T{"Autorização independente<br/>da ferramenta"} --> H["Aprovação humana<br/>quando exigida"]
+    H --> EX["Executor com privilégio mínimo"]
+    EX --> B["Sistema de negócio"]
+  end
+  P --> O
+  V --> R
+  S -->|resposta| A["Resposta ao usuário<br/><small>com fonte e versão</small>"]
+  S -->|ação| T
+  B -->|"resultado = entrada não confiável"| O
+  L[("Telemetria mínima protegida")]
+  G -.-> L
+  T -.-> L
+  EX -.-> L
+  classDef inicio fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#1e3a8a
+  classDef controle fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#78350f
+  classDef ok fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#14532d
+  classDef sensivel fill:#fee2e2,stroke:#dc2626,stroke-width:2px,color:#7f1d1d
+  classDef etapa fill:#f1f5f9,stroke:#64748b,color:#0f172a
+  class U inicio
+  class P,R,S,T,H controle
+  class A ok
+  class B,EX sensivel
+  class G,D,I,V,O,C,M,L etapa
 ~~~
+
+<p align="center"><img src="../assets/camadas-de-defesa.svg" width="100%" alt="Oito camadas de defesa de uma aplicação de IA" /></p>
 
 O gateway autentica, limita uso e associa a solicitação a uma identidade. A busca recebe o escopo calculado no servidor. O modelo recebe apenas o contexto necessário. A execução de uma ação passa por regras que verificam usuário, recurso, parâmetros e situação atual do processo.
 
 Uma resposta estruturada em JSON facilita validação sintática, mas não comprova autorização ou correção. Um valor monetário pode ser sintaticamente válido e empresarialmente indevido. Regras de negócio precisam verificar isso.
 
 Restrinja as credenciais e os destinos de rede do serviço que executa a ação. Na interface, impeça o carregamento automático de recursos externos e a execução de conteúdo ativo gerado pelo modelo.
+
+A regra aplicada em cada camada está descrita em formato de código no capítulo [Pseudocódigo dos controles](pseudocodigo.md).
 
 ## Proteção de RAG e memória
 
