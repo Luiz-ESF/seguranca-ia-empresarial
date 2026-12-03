@@ -34,7 +34,7 @@ Três princípios valem para todos os algoritmos.
 | 8 | [Responder a um incidente](#8-responder-a-um-incidente-de-exposição) | Operação | LLM02 · LLM09 | T02 · T07 · T10 · T12 |
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["1 · Atender"] --> B["2 · Buscar"]
   B --> C["3 · Minimizar"]
   C --> M(["Modelo"])
