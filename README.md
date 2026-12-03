@@ -162,7 +162,7 @@ op_id ← pedido.id_operação                                                  
 | [📝 Ficha de avaliação](templates/avaliacao-de-aplicacao.md) | Modelo para registrar uso, dados, componentes e decisão |
 | [⚠️ Registro de riscos](templates/registro-de-riscos.md) | Ficha por cenário com priorização e exemplo preenchido |
 | [✅ Checklist](docs/checklist.md) | Condições antes do piloto, da conexão de dados e da liberação |
-| [📄 Resumo executivo](docs/resumo-executivo.pdf) | Seis páginas para quem decide |
+| [📄 Resumo executivo](docs/resumo-executivo.pdf) | Oito páginas para quem decide |
 
 ## Estrutura do repositório
 
